@@ -5,7 +5,7 @@
 
 Coffee Shop Sales Data Analysis
 
-## 📝 Brief One Line Summary
+## 📝 Summary
 
 A SQL-based analytics project exploring sales, revenue trends, and customer behavior in a coffee shop dataset.
 
@@ -92,5 +92,7 @@ Managers can use this analysis to:
 * Perform **predictive sales forecasting**
 
 ## ✉️ Author & Contact
-
+* Author: Ankita Basu
+* LinkedIn: www.linkedin.com/in/ankita-basu-a7b0b628b
+* Email: ankita16basu@gmail.com
 
